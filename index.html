@@ -153,7 +153,7 @@
     <header>
       <div>
         <p class="brand">Spalter <span>Fitness</span></p>
-        <p class="meta">Package ID: <code>com.spalterfitness.app</code> &middot; Effective Date: December 19, 2026</p>
+        <p class="meta">Package ID: <code>com.spalterfitness.app</code> &middot; Effective Date: December 22, 2026</p>
       </div>
       <nav class="lang-nav" aria-label="Language">
         <a href="#en">English</a>
@@ -168,25 +168,17 @@
         <code>com.spalterfitness.app</code>) handles information when you use the mobile application.
       </p>
 
-      <h2>1. Offline-First &amp; Local Workout Storage</h2>
-      <p>
-        Spalter Fitness is designed to work offline with no account creation or sign-in required.
-        All content you create in the app—including custom workouts, classes, exercise entries, weekly schedules,
-        instructor notes, and app preferences—is stored exclusively on your device using local storage.
-      </p>
+      <h2>1. Offline Use &amp; Optional Cloud Sync</h2>
+      <p>You can use Spalter Fitness without an account. Workout and schedule data are stored on your device. If you choose to sign in using Google or an email/username and password, Firebase Authentication manages your account and Cloud Firestore provides optional account-based backup and restore across devices. When signed in, your workout and account data may sync automatically.</p>
 
-      <h2>2. Data We Collect</h2>
-      <p>
-        We do <strong>not</strong> collect, sell, or share personal information (such as your name, email address,
-        or location), health/biometric data, or your custom workout content (workout names, class plans, or private
-        instructor notes).
-      </p>
-      <p>
-        To understand how features are used and improve app reliability, Spalter Fitness uses
-        <strong>Google Analytics for Firebase</strong> to collect anonymized usage events—such as screens viewed,
-        workout types started or completed, timer actions, and general app settings (e.g., language and theme)—along
-        with basic technical diagnostics (app version, OS version, device model, and an app-instance identifier).
-      </p>
+      <h2>2. Data We Collect and Why</h2>
+      <ul>
+        <li><strong>Account information:</strong> Name (if provided), email address or username, Firebase user ID, sign-in provider, profile photo URL if supplied by Google, and authentication credentials processed by Firebase Authentication. Used for account management and access to cloud sync.</li>
+        <li><strong>Fitness and user-created content:</strong> Workouts, classes, custom exercises, workout history (including durations and rounds), weekly schedules, preferences and instructor notes are backed up to Firestore when you sign in. Used to save and restore your data.</li>
+        <li><strong>Analytics:</strong> Google Analytics for Firebase collects app interactions (including screen views, workout types, workout durations and rounds, timer actions and app preferences), approximate location derived from IP address, app-instance/device identifiers (including advertising ID where available), and device and app information such as model, OS and app version. We use this information to understand usage and improve the app. Analytics can be collected even when you are not signed in.</li>
+        <li><strong>Support:</strong> If you contact us, we receive your message, subject and any name or email address you provide so we can respond.</li>
+      </ul>
+      <p>We do not sell personal information. We do not collect precise GPS location, heart rate or biometric measurements as part of the workout timer.</p>
 
       <h2>3. User-Initiated Sharing &amp; Backups</h2>
       <p>
@@ -203,26 +195,14 @@
         <li><strong>Wake Lock:</strong> Used to keep the workout timer screen awake during active sessions.</li>
       </ul>
 
-      <h2>5. Third-Party Services &amp; Advertisements</h2>
-      <p>
-        Spalter Fitness integrates <strong>Google Analytics for Firebase</strong> (provided by Google LLC) for
-        aggregated usage analytics. You can review how Google processes data in the
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
-        Spalter Fitness does not currently integrate external ad networks, and analytics data is never sold.
-      </p>
+      <h2>5. Service Providers &amp; Advertisements</h2>
+      <p>We use Firebase Authentication, Cloud Firestore, and Google Analytics for Firebase (Google LLC) for sign-in, cloud sync, and analytics, and Resend to deliver messages you submit through the contact form. Data is encrypted in transit when sent to these services. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Resend Privacy Policy</a>. Spalter Fitness does not currently integrate an external ad network.</p>
 
       <h2>6. Data Retention &amp; Deletion</h2>
-      <p>
-        Because all workout and schedule data is stored locally on your device, you have full control over it at all
-        times. You can reset app settings in <em>Settings &rarr; Privacy &amp; Info</em> or permanently delete all
-        stored app data by clearing the app's storage in your device settings or uninstalling the app. Aggregated
-        analytics data is retained according to Google Analytics retention policies and is not linked to your identity.
-      </p>
+      <p>Local data remains on your device until you remove it, clear app storage, or uninstall the app. Uninstalling does not delete your cloud account or its backup. Cloud data is retained to provide your account and sync features until it is deleted. To request permanent deletion of your account and associated cloud data, visit our <a href="./delete-account.html"><strong>Account &amp; Data Deletion Request</strong></a> page or use Settings &rarr; Account &amp; Cloud Sync &rarr; Request account deletion in the app. Analytics information is handled under the applicable Google Analytics retention settings.</p>
 
       <h2>7. Children's Privacy</h2>
-      <p>
-        Spalter Fitness does not knowingly collect any personal data from anyone, including children under the age of 13.
-      </p>
+      <p>We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information, please contact us so we can address the request.</p>
 
       <h2>8. Changes to This Policy</h2>
       <p>
@@ -244,24 +224,17 @@
         <code>com.spalterfitness.app</code>) מטפלת במידע בעת השימוש באפליקציה.
       </p>
 
-      <h2>1. פעולה מקומית ללא צורך בחשבון</h2>
-      <p>
-        Spalter Fitness פועלת ללא צורך ביצירת חשבון או בהרשמה ומתפקדת גם ללא חיבור לאינטרנט.
-        כל התוכן שאתם יוצרים באפליקציה — כולל אימונים מותאמים אישית, שיעורים, תרגילים, לוח שבועי,
-        הערות למדריך והעדפות מערכת — נשמר מקומית על המכשיר שלכם בלבד.
-      </p>
+      <h2>1. שימוש ללא חשבון וסנכרון אופציונלי בענן</h2>
+      <p>ניתן להשתמש ב-Spalter Fitness ללא חשבון. נתוני האימונים ולוח הזמנים נשמרים במכשיר. אם תבחרו להתחבר באמצעות Google או באמצעות אימייל/שם משתמש וסיסמה, Firebase Authentication מנהל את החשבון ו-Cloud Firestore מאפשר גיבוי ושחזור בין מכשירים. כאשר אתם מחוברים, ייתכן שנתוני האימונים והחשבון יסונכרנו באופן אוטומטי.</p>
 
-      <h2>2. מידע שאנו אוספים</h2>
-      <p>
-        אנו <strong>איננו</strong> אוספים, מוכרים או משתפים מידע אישי מזהה (כגון שם, כתובת אימייל או מיקום),
-        נתוני בריאות או תוכן אימונים אישי (שמות אימונים, מערכי שיעור או הערות פרטיות למדריך).
-      </p>
-      <p>
-        כדי להבין כיצד נעשה שימוש בתכונות האפליקציה ולשפר את יציבותה, Spalter Fitness עושה שימוש ב-
-        <strong>Google Analytics for Firebase</strong> לאיסוף נתוני שימוש אנונימיים ומצטברים — כגון מסכים
-        שנצפו, סוגי אימונים שהותחלו או הושלמו, פעולות טיימר והעדפות כלליות (כמו שפה וערכת נושא) — לצד מידע
-        טכני בסיסי (גרסת אפליקציה, גרסת מערכת הפעלה, דגם מכשיר ומזהה מופע אפליקציה של Firebase).
-      </p>
+      <h2>2. מידע שאנו אוספים ומטרת השימוש</h2>
+      <ul>
+        <li><strong>פרטי חשבון:</strong> שם (אם נמסר), אימייל או שם משתמש, מזהה משתמש ב-Firebase, ספק התחברות, קישור לתמונת פרופיל אם סופק על ידי Google ופרטי אימות שמעובדים על ידי Firebase Authentication. משמשים לניהול החשבון ולגישה לסנכרון.</li>
+        <li><strong>נתוני כושר ותוכן שהמשתמש יצר:</strong> אימונים, שיעורים, תרגילים אישיים, היסטוריית אימונים (לרבות משך וסבבים), לוחות זמנים שבועיים, העדפות והערות מדריך מגובים ל-Firestore כאשר אתם מחוברים, לצורך שמירה ושחזור.</li>
+        <li><strong>אנליטיקה:</strong> Google Analytics for Firebase אוסף אירועי שימוש (כגון צפייה במסכים, סוגי אימונים, משך אימון וסבבים, פעולות טיימר והעדפות), מיקום משוער הנגזר מכתובת IP, מזהי מכשיר ומופע אפליקציה (לרבות מזהה פרסום אם קיים) ומידע כגון דגם מכשיר וגרסת מערכת ואפליקציה. אנו משתמשים במידע כדי להבין את השימוש ולשפר את האפליקציה. ייתכן שייאספו נתוני אנליטיקה גם ללא התחברות.</li>
+        <li><strong>תמיכה:</strong> אם תפנו אלינו, נקבל את ההודעה, הנושא וכל שם או אימייל שתמסרו כדי שנוכל להשיב.</li>
+      </ul>
+      <p>איננו מוכרים מידע אישי. איננו אוספים מיקום GPS מדויק, קצב לב או מדידות ביומטריות כחלק מטיימר האימון.</p>
 
       <h2>3. שיתוף וגיבוי ביוזמת המשתמש</h2>
       <p>
@@ -277,25 +250,14 @@
         <li><strong>מניעת כיבוי מסך (Wake Lock):</strong> לשמירה על מסך האימון דולק במהלך אימון פעיל.</li>
       </ul>
 
-      <h2>5. שירותי צד שלישי ופרסומות</h2>
-      <p>
-        Spalter Fitness משלבת את <strong>Google Analytics for Firebase</strong> (מטעם Google LLC) לצורך
-        ניתוח שימוש מצטבר. ניתן לעיין באופן שבו Google מעבדת מידע ב<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">מדיניות הפרטיות של Google</a>.
-        נכון לעכשיו, האפליקציה אינה משלבת רשתות פרסום חיצוניות ונתוני האנליטיקה אינם נמכרים לעולם.
-      </p>
+      <h2>5. ספקי שירות ופרסומות</h2>
+      <p>אנו משתמשים ב-Firebase Authentication, Cloud Firestore ו-Google Analytics for Firebase (Google LLC) לצורך התחברות, סנכרון ואנליטיקה, וב-Resend להעברת פניות שנשלחות דרך טופס יצירת הקשר. המידע מוצפן בעת העברתו לשירותים אלה. ניתן לקרוא את <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">מדיניות הפרטיות של Google</a> ואת <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">מדיניות הפרטיות של Resend</a>. נכון לעכשיו האפליקציה אינה משלבת רשת פרסום חיצונית.</p>
 
       <h2>6. שמירת מידע ומחיקתו</h2>
-      <p>
-        מאחר שכל נתוני האימונים והלוח השבועי נשמרים מקומית על המכשיר שלכם, השליטה המלאה נמצאת בידיכם.
-        ניתן לאפס הגדרות תחת <em>הגדרות &larr; פרטיות ומידע</em>, או למחוק את כל המידע לצמיתות באמצעות
-        ניקוי נתוני האפליקציה בהגדרות המכשיר או הסרת האפליקציה. נתוני אנליטיקה מצטברים נשמרים בהתאם למדיניות
-        השמירה של Google Analytics ואינם מקושרים לזהותכם האישית.
-      </p>
+      <p>נתונים מקומיים נשארים במכשיר עד למחיקתם, ניקוי נתוני האפליקציה או הסרתה. הסרת האפליקציה אינה מוחקת את החשבון או הגיבוי בענן. הנתונים בענן נשמרים לצורך שירותי החשבון והסנכרון עד למחיקתם. כדי לבקש מחיקה לצמיתות של החשבון והמידע המשויך אליו בענן, ניתן להיכנס לדף <a href="./delete-account.html"><strong>בקשה למחיקת חשבון ומידע</strong></a> או לבחור באפליקציה בהגדרות, חשבון וגיבוי בענן, בקשת מחיקת חשבון. נתוני האנליטיקה מנוהלים בהתאם להגדרות השמירה של Google Analytics.</p>
 
       <h2>7. פרטיות ילדים</h2>
-      <p>
-        האפליקציה אינה אוספת מידע אישי מאף משתמש, לרבות ילדים מתחת לגיל 13.
-      </p>
+      <p>איננו אוספים ביודעין מידע אישי מילדים מתחת לגיל 13. אם לדעתכם ילד מסר מידע אישי, פנו אלינו כדי שנוכל לטפל בבקשה.</p>
 
       <h2>8. שינויים במדיניות</h2>
       <p>
